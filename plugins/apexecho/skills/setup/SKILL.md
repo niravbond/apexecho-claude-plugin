@@ -17,9 +17,9 @@ Call `apexecho_list_domains`.
 
 ## Get a key
 
-1. Sign in at https://app.apexechoai.com. New users can start free there.
-2. Open Settings > Enterprise > API keys and create a key. API keys are part of the Business plan.
-3. Pick the permissions: `read` is enough to view results. Add `write` to run and re-test prompts from Claude Code; those runs spend ApexEcho credits.
+1. Sign in at https://app.apexechoai.com. New users can start on the free plan.
+2. Open Team & settings > API keys (https://app.apexechoai.com/settings/enterprise#api-keys) and create a key. Every plan can create keys.
+3. On the free plan the key can read results. On a paid plan it can also run and re-test prompts from Claude Code; those runs use the plan's credits.
 4. Copy the key. It starts with `apk_` and is shown once.
 
 ## Save the key in Claude Code

@@ -5,7 +5,7 @@ description: Re-run ApexEcho AI prompt tests after site or content changes and c
 
 # Re-test prompts with ApexEcho
 
-Running or re-testing prompts spends the user's ApexEcho credits (one per test) and needs an API key with the `write` permission.
+Running or re-testing prompts spends the user's ApexEcho credits (one per test) and needs a paid ApexEcho plan; free-plan keys can only read.
 
 ## Steps
 
@@ -19,4 +19,4 @@ Running or re-testing prompts spends the user's ApexEcho credits (one per test) 
    - A brand-new prompt: `apexecho_run_prompt_test` with the domain id, the prompt as a person would ask it, and the engine.
 4. Report per prompt and engine: before and after for mentioned and rank, and new or lost citations. Say plainly when nothing changed; AI answers vary between runs and new pages can take weeks to be picked up, so one run is a signal, not proof.
 
-If a run fails for a missing permission, credits or plan, say so and point to the `setup` skill.
+If a run fails because the key is read-only, credits ran out or the plan is too small, say so plainly; upgrading is done in the ApexEcho app.
