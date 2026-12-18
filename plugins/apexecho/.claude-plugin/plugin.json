@@ -1,7 +1,7 @@
 {
   "name": "apexecho",
   "displayName": "ApexEcho AI",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "AEO and AI visibility data in Claude Code. See where ChatGPT, Perplexity and Google AI Overviews mention or skip your brand, which competitors and sources they cite, and what to fix, then re-test after you ship.",
   "author": {
     "name": "ApexEcho AI",
@@ -29,7 +29,7 @@
     "api_key": {
       "type": "string",
       "title": "ApexEcho API key",
-      "description": "Starts with apk_. Create one in ApexEcho under Team & settings > API keys; every plan can. Free-plan keys read your data; paid-plan keys can also run and re-test prompts.",
+      "description": "Starts with apk_. Create one in ApexEcho under Team & API keys; every plan can. Free-plan keys read your data; paid-plan keys can also run and re-test prompts.",
       "sensitive": true,
       "required": true
     }

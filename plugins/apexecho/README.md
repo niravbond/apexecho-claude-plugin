@@ -16,14 +16,9 @@ See how ChatGPT, Perplexity and Google AI Overviews talk about your brand, witho
 - Claude Code with plugin support.
 - An ApexEcho AI account (the free plan works) and an API key from Team & settings > API keys. Free-plan keys read your data. Paid plans can also run and re-test prompts, which use your plan's credits.
 
-## Install
+## Get started
 
-```bash
-claude plugin marketplace add niravbond/apexecho-claude-plugin
-claude plugin install apexecho@apexecho
-```
-
-Claude Code asks for your API key when the plugin is enabled and keeps it in its credential store. Then try:
+Add the plugin from the Claude plugin directory. When you enable it, Claude asks for your ApexEcho API key. Then try:
 
 ```
 /apexecho:aeo-report acme.com
