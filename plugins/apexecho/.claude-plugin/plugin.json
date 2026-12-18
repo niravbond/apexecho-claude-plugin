@@ -1,7 +1,7 @@
 {
   "name": "apexecho",
   "displayName": "ApexEcho AI",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "AEO and AI visibility data in Claude Code. See where ChatGPT, Perplexity and Google AI Overviews mention or skip your brand, which competitors and sources they cite, and what to fix, then re-test after you ship.",
   "author": {
     "name": "ApexEcho AI",

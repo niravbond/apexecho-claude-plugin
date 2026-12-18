@@ -13,16 +13,7 @@ See how ChatGPT, Perplexity and Google AI Overviews talk about your brand, witho
 
 ## Requirements
 
-- Claude Code with plugin support.
 - An ApexEcho AI account (the free plan works) and an API key from the API keys page. Free-plan keys read your data. Paid plans can also run and re-test prompts, which use your plan's credits.
-
-## Get started
-
-Add the plugin from the Claude plugin directory. When you enable it, Claude asks for your ApexEcho API key. Then try:
-
-```
-/apexecho:aeo-report acme.com
-```
 
 ## Data and privacy
 
@@ -30,4 +21,4 @@ The plugin talks only to `app.apexechoai.com`. It sends your API key and the req
 
 ## Support
 
-Questions or problems: open an issue in this repository or use the contact options at https://apexechoai.com.
+Questions or problems: use the contact options at https://apexechoai.com.
