@@ -2,7 +2,7 @@
   "mcpServers": {
     "apexecho": {
       "type": "http",
-      "url": "${user_config.mcp_url}",
+      "url": "https://app.apexechoai.com/mcp/v1",
       "headers": {
         "Authorization": "Bearer ${user_config.api_key}"
       }
