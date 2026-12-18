@@ -14,7 +14,7 @@ See how ChatGPT, Perplexity and Google AI Overviews talk about your brand, witho
 ## Requirements
 
 - Claude Code with plugin support.
-- An ApexEcho AI account with an API key (Settings > Enterprise > API keys). API keys are part of the Business plan. A `read` key shows data; add `write` to run and re-test prompts, which spend ApexEcho credits.
+- An ApexEcho AI account (the free plan works) and an API key from Team & settings > API keys. Free-plan keys read your data. Paid plans can also run and re-test prompts, which use your plan's credits.
 
 ## Install
 
