@@ -1,0 +1,39 @@
+{
+  "name": "apexecho",
+  "description": "ApexEcho AI plugins for Claude Code: track and improve how ChatGPT, Perplexity and Google AI Overviews mention your brand.",
+  "owner": {
+    "name": "ApexEcho AI",
+    "url": "https://apexechoai.com"
+  },
+  "plugins": [
+    {
+      "name": "apexecho",
+      "source": "./plugins/apexecho",
+      "description": "AEO and AI visibility data in Claude Code: brand mentions, ranks, competitors, citations and action plans from ChatGPT, Perplexity and Google AI Overviews, plus re-tests after you ship fixes.",
+      "category": "marketing",
+      "keywords": [
+        "aeo",
+        "geo",
+        "ai-visibility",
+        "llm-seo",
+        "answer-engine-optimization",
+        "seo",
+        "chatgpt",
+        "perplexity",
+        "ai-overviews"
+      ],
+      "relevance": {
+        "topic": "AI visibility (AEO)",
+        "signals": {
+          "filesRead": [
+            "**/llms.txt",
+            "**/llms-full.txt"
+          ],
+          "hosts": [
+            "app.apexechoai.com"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "apexecho",
+  "displayName": "ApexEcho AI",
+  "version": "0.1.0",
+  "description": "AEO and AI visibility data in Claude Code. See where ChatGPT, Perplexity and Google AI Overviews mention or skip your brand, which competitors and sources they cite, and what to fix, then re-test after you ship.",
+  "author": {
+    "name": "ApexEcho AI",
+    "url": "https://apexechoai.com"
+  },
+  "homepage": "https://app.apexechoai.com/integrations",
+  "license": "MIT",
+  "keywords": ["aeo", "geo", "ai-visibility", "llm-seo", "answer-engine-optimization", "generative-engine-optimization", "seo", "chatgpt", "perplexity", "google-ai-overviews", "citations", "share-of-voice"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://app.apexechoai.com/integrations",
+  "privacyPolicyUrl": "https://app.apexechoai.com/privacy",
+  "termsOfServiceUrl": "https://app.apexechoai.com/terms",
+  "network": { "hosts": ["app.apexechoai.com"] },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "ApexEcho API key",
+      "description": "Starts with apk_. Create one in ApexEcho under Settings > Enterprise > API keys. A read key is enough to view data; add the write permission to run and re-test prompts.",
+      "sensitive": true,
+      "required": true
+    },
+    "mcp_url": {
+      "type": "string",
+      "title": "ApexEcho MCP endpoint",
+      "description": "Leave as is unless ApexEcho support gives you another address.",
+      "default": "https://app.apexechoai.com/mcp/v1"
+    }
+  }
+}
